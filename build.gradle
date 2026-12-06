@@ -28,7 +28,7 @@ neoForge {
         }
         data {
             data()
-            programArguments.addAll '--mod', mod_id, '--all',
+            programArguments.addAll '--mod', mod_id as String, '--all',
                     '--output', file('src/generated/resources/').absolutePath,
                     '--existing', file('src/main/resources/').absolutePath
         }
@@ -39,7 +39,7 @@ neoForge {
 }
 
 dependencies {
-    implementation "curse.maven:tacz-1-21-1-1353462:9027337"
+    implementation "curse.maven:timeless-and-classics-zero-1028108:9623169"
     implementation "curse.maven:neurolib-1484243:8060559"
 }
 
