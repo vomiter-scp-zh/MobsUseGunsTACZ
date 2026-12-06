@@ -13,9 +13,6 @@ public abstract class IllagerModelGunPoseAccessMixin implements IGunPoseModelAcc
     @Shadow @Final private ModelPart head;
     @Shadow @Final private ModelPart rightArm;
     @Shadow @Final private ModelPart leftArm;
-
-    // IllagerModel 原版沒有 body 欄位，如果你需要 body rotation，
-    // 建議另外 shadow root，或在這裡直接回傳 root / dummy。
     @Shadow @Final private ModelPart root;
 
     @Override
@@ -25,7 +22,7 @@ public abstract class IllagerModelGunPoseAccessMixin implements IGunPoseModelAcc
 
     @Override
     public ModelPart mtacz$getBody() {
-        return root;
+        return root.getChild("body");
     }
 
     @Override
